@@ -309,6 +309,7 @@ Audit
 | [Marquez](https://github.com/MarquezProject/marquez) | [![Stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers) | Lineage metadata service and audit catalog |
 | [AI Verify](https://github.com/aisingapore/ai-verify) | [![Stars](https://img.shields.io/github/stars/aisingapore/ai-verify?style=social&color=white)](https://github.com/aisingapore/ai-verify/stargazers) | Responsible AI testing framework |
 | [NIST Dioptra](https://github.com/usnistgov/dioptra) | [![Stars](https://img.shields.io/github/stars/usnistgov/dioptra?style=social&color=white)](https://github.com/usnistgov/dioptra/stargazers) | AI risk testing, adversarial evaluation |
+| [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) | [![Stars](https://img.shields.io/github/stars/neomundi-io/neomundi-evidence-gateway?style=social&color=white)](https://github.com/neomundi-io/neomundi-evidence-gateway/stargazers) | Apache-2.0 Python CLI for offline integrity and signature checks on AI measurement archives |
 
 
 
